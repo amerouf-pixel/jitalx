@@ -174,7 +174,7 @@ const AppContent: React.FC = () => {
     >
       <video autoPlay loop muted playsInline className="fixed inset-0 z-0 h-full w-full object-cover opacity-50 pointer-events-none"><source src="/videos/Video%20Project%206.mp4" type="video/mp4" /></video>
       {/* Voile retire pour afficher la video */}
-      {/* {/* <CyberBackground /> */} */}
+      {/* CyberBackground retire */}
 
       <Header
         onOpenLanding={() => navigate('landing')}
