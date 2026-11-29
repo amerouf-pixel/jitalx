@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { AppRoute, SubscriptionTier } from '../types';
 import { cyberAudio } from '../utils/cyberAudio';
 import {
@@ -236,12 +236,12 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onEnterApp, onNavigate
   ];
 
   return (
-    <div className="min-h-screen bg-[#0a0910] text-slate-100 flex flex-col font-sans selection:bg-[#ff2a85]/30 selection:text-[#00f0ff] overflow-x-hidden">
-      <video autoPlay loop muted playsInline className="fixed inset-0 z-0 h-full w-full object-cover opacity-50 pointer-events-none"><source src="/videos/Video%20Project%206.mp4" type="video/mp4" /></video>
-      <div className="fixed inset-0 z-0 bg-gradient-to-b from-black/75 via-black/50 to-black/90 pointer-events-none" />
+    <div className="min-h-screen bg-transparent text-slate-100 flex flex-col font-sans selection:bg-[#ff2a85]/30 selection:text-[#00f0ff] overflow-x-hidden">
+      <video autoPlay loop muted playsInline className="fixed inset-0 z-0 h-full w-full object-cover pointer-events-none"><source src="/videos/bg-jitalx.mp4" type="video/mp4" /></video>
+      {/* Voile retire */}
       <CommercialNav activeRoute="landing" onNavigate={navigateTo} />
 
-      <main className="flex-1">
+      <main className="flex-1 relative z-10">
         {/* ================================================================= */}
         {/* 1. HERO SECTION â€” 10JITAL PROD                                    */}
         {/* ================================================================= */}
