@@ -1,4 +1,4 @@
-﻿import Brand10Jital from './components/Brand10Jital';
+import Brand10Jital from './components/Brand10Jital';
 import React, { useState, useEffect, useCallback } from 'react';
 import { AppRoute } from './types';
 import { AuthProvider, useAuth } from './context/AuthContext';
@@ -168,13 +168,13 @@ const AppContent: React.FC = () => {
     <div
       className={`relative min-h-screen text-slate-100 flex flex-col font-sans transition-colors duration-500 ${
         isSunsetNeon
-          ? 'bg-[#120428] selection:bg-[#ff2a85]/30 selection:text-[#00f0ff]'
-          : 'bg-[#090d16] selection:bg-cyan-500/30 selection:text-cyan-200'
+          ? 'bg-transparent selection:bg-[#ff2a85]/30 selection:text-[#00f0ff]'
+          : 'bg-transparent selection:bg-cyan-500/30 selection:text-cyan-200'
       }`}
     >
       <video autoPlay loop muted playsInline className="fixed inset-0 z-0 h-full w-full object-cover opacity-50 pointer-events-none"><source src="/videos/Video%20Project%206.mp4" type="video/mp4" /></video>
-      <div className="fixed inset-0 z-0 bg-gradient-to-b from-black/75 via-black/50 to-black/90 pointer-events-none" />
-      <CyberBackground />
+      {/* Voile retire pour afficher la video */}
+      {/* <CyberBackground /> */}
 
       <Header
         onOpenLanding={() => navigate('landing')}
