@@ -140,7 +140,7 @@ const AppContent: React.FC = () => {
         return (
           <HomeView
             onOpenNewItemModal={() =>
-      <Brand10Jital /> openNewItemModal('mission')}
+      openNewItemModal('mission')}
             onOpenStreamer={() => navigate('overlay')}
           />
         );
